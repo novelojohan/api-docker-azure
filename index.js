@@ -16,7 +16,7 @@ app.get('/', (req, res) => {
 app.get('/api/saludo/:nombre', (req, res) => {
   const { nombre } = req.params;
   res.json({
-    mensaje: `Hola, ${nombre}! Bienvenido a la práctica de Node.js.`
+    mensaje: `Holaaaaaa, ${nombre}! Esta versión se desplegó automáticamente con GitHub Actions.`
   });
 });
 
