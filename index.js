@@ -3,7 +3,7 @@ const app = express();
 
 const PORT = process.env.PORT || 3000;
 
-// Endpoint 1: raíz - mensaje de bienvenida con info del servidor
+// mensaje de bienvenida con info del servidor
 app.get('/', (req, res) => {
   res.json({
     mensaje: 'Backend de prueba corriendo correctamente',
@@ -12,11 +12,11 @@ app.get('/', (req, res) => {
   });
 });
 
-// Endpoint 2: saludo personalizado - recibe un nombre por parámetro de ruta
+// aqui modificas el mensaje que se "pushea" al main del repositorio 
 app.get('/api/saludo/:nombre', (req, res) => {
   const { nombre } = req.params;
   res.json({
-    mensaje: `Holaaaaaa, ${nombre}! Esta versión se desplegó automáticamente con GitHub Actions.`
+    mensaje: `Adios, ${nombre}! Esta versión se deslegó automáticamente con GitHub Actions.`
   });
 });
 
